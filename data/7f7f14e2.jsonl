@@ -3534,3 +3534,8 @@
 {"t":1796917050,"five_hour":14,"seven_day":31,"scoped":{"Fable":26},"ok":true}
 {"t":1796917380,"five_hour":14,"seven_day":31,"scoped":{"Fable":26},"ok":true}
 {"t":1796917710,"five_hour":14,"seven_day":31,"scoped":{"Fable":26},"ok":true}
+{"t":1796918010,"five_hour":14,"seven_day":31,"scoped":{"Fable":26},"ok":true}
+{"t":1796918340,"five_hour":14,"seven_day":31,"scoped":{"Fable":26},"ok":true}
+{"t":1796976273,"five_hour":null,"seven_day":null,"scoped":{},"ok":false}
+{"t":1796976603,"five_hour":1,"seven_day":32,"scoped":{"Fable":27},"ok":true}
+{"t":1796976933,"five_hour":1,"seven_day":32,"scoped":{"Fable":27},"ok":true}
