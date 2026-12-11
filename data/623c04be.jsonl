@@ -6678,3 +6678,5 @@
 {"t":1796756758,"five_hour":1.0,"seven_day":22.0,"scoped":{"Fable":10},"ok":true}
 {"t":1796757059,"five_hour":1.0,"seven_day":22.0,"scoped":{"Fable":10},"ok":true}
 {"t":1796757360,"five_hour":1.0,"seven_day":22.0,"scoped":{"Fable":10},"ok":true}
+{"t":1796757660,"five_hour":1.0,"seven_day":22.0,"scoped":{"Fable":10},"ok":true}
+{"t":1797025645,"five_hour":null,"seven_day":null,"scoped":{},"ok":false}
