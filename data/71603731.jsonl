@@ -7055,3 +7055,6 @@
 {"t":1797003985,"five_hour":5.0,"seven_day":34.0,"scoped":{"Fable":29},"ok":true}
 {"t":1797071804,"five_hour":null,"seven_day":null,"scoped":{},"ok":false}
 {"t":1797072105,"five_hour":1.0,"seven_day":0.0,"scoped":{"Fable":0},"ok":true}
+{"t":1797072406,"five_hour":1.0,"seven_day":0.0,"scoped":{"Fable":0},"ok":true}
+{"t":1797072706,"five_hour":1.0,"seven_day":0.0,"scoped":{"Fable":0},"ok":true}
+{"t":1797073007,"five_hour":1.0,"seven_day":0.0,"scoped":{"Fable":0},"ok":true}
