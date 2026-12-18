@@ -7566,3 +7566,6 @@
 {"t":1797519245,"five_hour":0.0,"seven_day":17.0,"scoped":{"Fable":6},"ok":true}
 {"t":1797519546,"five_hour":0.0,"seven_day":17.0,"scoped":{"Fable":6},"ok":true}
 {"t":1797519875,"five_hour":0.0,"seven_day":17.0,"scoped":{"Fable":6},"ok":true}
+{"t":1797520205,"five_hour":0.0,"seven_day":17.0,"scoped":{"Fable":6},"ok":true}
+{"t":1797581175,"five_hour":null,"seven_day":null,"scoped":{},"ok":false}
+{"t":1797581553,"five_hour":null,"seven_day":null,"scoped":{},"ok":false}
